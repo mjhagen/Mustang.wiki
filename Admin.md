@@ -4,7 +4,7 @@ All views are configured using attributes in the model components.
 
 ### List view
 
-There are two types of lists, a paging list, and a tree view (WIP).
+There are two types of lists, a paging list, and a tree view.
 
 #### Paging list view
 
@@ -17,6 +17,6 @@ The views are called in a hierarchy and each level can be customized using own t
     * common:elements/line
       * common:elements/fielddisplay (called multiple times, once for each field)
 
+#### Tree view
 
-
-
+(coming soon)
