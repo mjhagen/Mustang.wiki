@@ -2,12 +2,6 @@
 
 If you choose to use the built-in list and detail views, you can use these attributes on your model components:
 
-### Default views
-
-* list
-* detail
-* edit
-
 ### [Component attributes](./component-attributes)
 
 * hide
@@ -26,6 +20,14 @@ If you choose to use the built-in list and detail views, you can use these attri
 * orderinform
 * orderinlist
 * orderininline
+
+## Admin (basic CRUD functionality)
+
+### Default views
+
+* list
+* detail
+* edit
 
 ### Helper views
 
