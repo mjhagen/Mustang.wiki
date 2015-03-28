@@ -8,10 +8,12 @@ Sets the default SQL instruction for sorting this entity in list views (also in 
 
 Example:
 
-    component defaultSort="MyFirstField DESC"
-    {
-      property name="MyFirstField"
-    }
+```coldfusion
+component defaultSort="MyFirstField DESC"
+{
+  property name="MyFirstField"
+}
+```
 
 ## hideDelete
 ## list
