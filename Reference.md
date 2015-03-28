@@ -2,7 +2,7 @@
 
 If you choose to use the built-in list and detail views, you can use these attributes on your model components:
 
-### [Component attributes](./component-attributes)
+### [Component attributes](./Component-Attributes)
 
 * hide
 * defaultSort
@@ -11,7 +11,7 @@ If you choose to use the built-in list and detail views, you can use these attri
 * classColumn
 * where
 
-### [Property attributes](./property-attributes)
+### [Property attributes](./Property-Attributes)
 
 * inform
 * inlist
