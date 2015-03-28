@@ -1,8 +1,8 @@
-## model component attributes
+## Model component attributes
 
 If you choose to use the built-in list and detail views, you can use these attributes on your model components:
 
-### Component attributes
+### [Component attributes](./component-attributes)
 
 * hide
 * defaultSort
@@ -20,4 +20,3 @@ If you choose to use the built-in list and detail views, you can use these attri
 * orderinform
 * orderinlist
 * orderininline
-
