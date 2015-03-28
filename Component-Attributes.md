@@ -25,7 +25,7 @@ Hides the `delete` button on the detail view.
 ## list
 `string`
 
-Sets the list type. Can be `default` or `tree`.
+Sets the list type. Can be `table` or `tree`, default is `table`.
 
 ## classColumn
 `string`
