@@ -11,7 +11,7 @@ If you choose to use the built-in list and detail views, you can use these attri
 * classColumn
 * where
 
-### Property attributes
+### [Property attributes](./property-attributes)
 
 * inform
 * inlist
