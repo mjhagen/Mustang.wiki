@@ -1,21 +1,50 @@
 ## hide
 
-Hides this component from the main navigation
+Hides this component from the main navigation.
 
 ## defaultSort
 
-Sets the default SQL instruction for sorting this entity in list views (also in selects)
+Sets the default SQL instruction for sorting this entity in list views (also in selects).
 
 Example:
 
 ```coldfusion
 component defaultSort="MyFirstField DESC"
 {
-  property name="MyFirstField"
+  property name="MyFirstField";
 }
 ```
 
 ## hideDelete
+
+Hides the `delete` button on the detail view.
+
 ## list
+
+Sets the list type. Can be `default` or `tree`.
+
 ## classColumn
+
+Lets a record define which css class to use. For example, when a record has a status field you could have a status called "important" which would then be used to add a custom css class to that row in the list view.
+
+Example:
+
+```coldfusion
+component classColumn="status"
+{
+  property name="status";
+}
+```
+
 ## where
+
+Used to provide a default `WHERE` statement.
+
+Example:
+
+```coldfusion
+component where="foo='bar'"
+{
+  proerty name="foo"
+}
+```
