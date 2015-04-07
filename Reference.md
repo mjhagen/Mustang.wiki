@@ -2,6 +2,10 @@
 
 If you choose to use the built-in list and detail views, you can use these attributes on your model components:
 
+### Installation
+
+* Configuration file
+
 ### [Component attributes](./Component-Attributes)
 
 * hide
