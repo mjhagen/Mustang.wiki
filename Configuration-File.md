@@ -1,3 +1,23 @@
+The configuration file is a json file inside /config and is used to configure each URL the application runs on, for instance a developer config and a production config.
+
+The file is named using the hostname: `mstng.info.json`
+
+And looks a bit like this:
+
+```json
+{
+  "appIsLive"       : false,
+  "showDebug"       : true,
+  "datasource"      : "mstng_local",
+  "webroot"         : "http://mstng.dev",
+  "debugIP"         : "127.0.0.1",
+  "disableSecurity" : false,
+  "fileUploads"     : "C:\\Projects\\ProjectsTemporaryFiles\\files_mstng"
+}
+```
+
+## Available options:
+
 ### debugEmail
 `string` Email addres where error messages will be sent. Also, when `showDebug` is turned on, this address is used to send all other email to.
 
