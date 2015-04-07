@@ -1,0 +1,14 @@
+* debugEmail
+* showDebug
+* ownerEmail
+* cfAdminPassword
+* appIsLive
+* debugIP
+* datasource
+* log
+* lognotes
+* nukescript
+* webroot
+* reloadpw
+* disableSecurity
+* fileUploads
