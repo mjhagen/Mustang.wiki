@@ -16,6 +16,8 @@ And looks a bit like this:
 }
 ```
 
+In production mode the file is cached and can be refreshed using the site wide reload password (set in this file).
+
 ## Available options:
 
 ### debugEmail
