@@ -4,7 +4,7 @@ If you choose to use the built-in list and detail views, you can use these attri
 
 ### Installation
 
-* Configuration file
+* [Configuration file](./Configuration-File)
 
 ### [Component attributes](./Component-Attributes)
 
